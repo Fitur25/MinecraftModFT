@@ -22,6 +22,10 @@ public class TitanArms {
             () -> new ScytheItem(Tiers.NETHERITE, 5, -2.8f, new Item.Properties().fireResistant()));
     public static final RegistryObject<Item> HAMMER = ITEMS.register("lens_hammer",
             () -> new HammerItem(Tiers.NETHERITE, 8, -3.2f, new Item.Properties().fireResistant()));
+    public static final RegistryObject<Item> BLADE = ITEMS.register("glitch_blade",
+            () -> new GlitchBladeItem(Tiers.NETHERITE, 4, -2.4f, new Item.Properties().fireResistant()));
+    public static final RegistryObject<Item> BASS = ITEMS.register("bass_breaker",
+            () -> new BassItem(Tiers.NETHERITE, 6, -3.0f, new Item.Properties().fireResistant()));
 
     public static final RegistryObject<EntityType<ThrownScythe>> THROWN = ENTITIES.register("thrown_scythe",
             () -> EntityType.Builder.<ThrownScythe>of(ThrownScythe::new, MobCategory.MISC)
@@ -39,6 +43,8 @@ public class TitanArms {
         if (e.getTabKey() == CreativeModeTabs.COMBAT) {
             e.accept(SCYTHE.get());
             e.accept(HAMMER.get());
+            e.accept(BLADE.get());
+            e.accept(BASS.get());
         }
     }
 }
