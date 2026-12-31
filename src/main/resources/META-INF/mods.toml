@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="titanarms"
+version="1.0"
+displayName="Titan Arms"
+description="Оружие со способностями"
